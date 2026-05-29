@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فرم قبل از شروع دوره فست لایف</title>
+<style>
+  :root{
+    --bg:#f5f3ee;
+    --card:#ffffff;
+    --ink:#2b2b2b;
+    --muted:#6f6a63;
+    --accent:#7a5c3e;
+    --accent-soft:#efe7dc;
+    --line:#e3ddd2;
+    --warn-bg:#fbf1e7;
+    --warn-line:#e2b48a;
+    --warn-ink:#8a4b1e;
+    --req:#b23b3b;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.9;
+    font-size:16px;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:24px 16px 80px;}
+  header.intro{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:28px 24px;
+    margin-bottom:22px;
+  }
+  header.intro h1{font-size:1.55rem;margin:0 0 10px;color:var(--accent);}
+  header.intro p{margin:0;color:var(--muted);}
+  .q{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:22px 22px 18px;
+    margin-bottom:18px;
+  }
+  .q .num{
+    display:inline-block;
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-weight:700;
+    border-radius:8px;
+    padding:1px 10px;
+    margin-left:8px;
+    font-size:.85rem;
+  }
+  .q label.title{font-weight:700;display:block;margin-bottom:6px;font-size:1.05rem;}
+  .req{color:var(--req);margin-right:3px;}
+  .hint{color:var(--muted);font-size:.9rem;margin:4px 0 14px;}
+  .note{
+    background:var(--accent-soft);
+    border-radius:10px;
+    padding:10px 14px;
+    color:var(--muted);
+    font-size:.9rem;
+    margin:8px 0 0;
+  }
+  .warn{
+    background:var(--warn-bg);
+    border:1px solid var(--warn-line);
+    color:var(--warn-ink);
+    border-radius:10px;
+    padding:12px 16px;
+    font-size:.92rem;
+    margin:0 0 14px;
+  }
+  input[type=text],input[type=number],textarea,select{
+    width:100%;
+    padding:11px 13px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    font-family:inherit;
+    font-size:1rem;
+    background:#fcfbf8;
+    color:var(--ink);
+    margin-bottom:10px;
+  }
+  textarea{min-height:90px;resize:vertical;}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent);}
+  .field-label{font-weight:600;font-size:.95rem;display:block;margin-bottom:4px;}
+  .opt{
+    display:flex;align-items:flex-start;gap:10px;
+    padding:9px 12px;border:1px solid var(--line);
+    border-radius:10px;margin-bottom:8px;cursor:pointer;
+    transition:background .15s,border-color .15s;
+    background:#fcfbf8;
+  }
+  .opt:hover{border-color:var(--accent);}
+  .opt input{margin-top:6px;flex:none;width:18px;height:18px;accent-color:var(--accent);}
+  .opt span{flex:1;}
+  .opt.checked{background:var(--accent-soft);border-color:var(--accent);}
+  .maxnote{color:var(--muted);font-size:.85rem;margin-bottom:10px;}
+  .other-text{margin-top:-2px;}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  @media(max-width:520px){.grid2{grid-template-columns:1fr;}}
+  .submit-row{margin-top:26px;text-align:center;}
+  button[type=submit]{
+    background:var(--accent);color:#fff;border:none;
+    padding:15px 48px;border-radius:12px;font-size:1.1rem;
+    font-family:inherit;font-weight:700;cursor:pointer;
+  }
+  button[type=submit]:hover{background:#634a30;}
+  .hidden{display:none;}
+  footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:26px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="intro">
+    <h1>فرم قبل از شروع دوره فست لایف</h1>
+    <p>خوش اومدی. این فرم برای شناخت نقطه‌ی شروع توئه. صادقانه و راحت جواب بده — اینجا جای قضاوت نیست.</p>
+  </header>
+
+  <form action="https://formsubmit.co/mr.hunter.sv@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="ثبت‌نام جدید فرم قبل دوره فست لایف">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://form.jotform.com/thanks">
+
+    <!-- Q1 -->
+    <div class="q">
+      <label class="title"><span class="num">۱</span>نام، سن، جنسیت، کشور محل زندگی</label>
+      <div class="grid2">
+        <div>
+          <span class="field-label">نام و نام خانوادگی<span class="req">*</span></span>
+          <input type="text" name="نام و نام خانوادگی" required>
+        </div>
+        <div>
+          <span class="field-label">سن<span class="req">*</span></span>
+          <input type="number" name="سن" min="1" max="120" required>
+        </div>
+      </div>
+      <span class="field-label">جنسیت<span class="req">*</span></span>
+      <select name="جنسیت" id="gender" required>
+        <option value="">انتخاب کن…</option>
+        <option value="زن">زن</option>
+        <option value="مرد">مرد</option>
+      </select>
+      <span class="field-label">کشور محل زندگی<span class="req">*</span></span>
+      <input type="text" name="کشور محل زندگی" required>
+    </div>
+
+    <!-- Q2 -->
+    <div class="q">
+      <label class="title"><span class="num">۲</span>قد و وزن فعلی</label>
+      <div class="grid2">
+        <div>
+          <span class="field-label">قد (سانتی‌متر)</span>
+          <input type="number" name="قد به سانتی‌متر" min="50" max="250">
+        </div>
+        <div>
+          <span class="field-label">وزن فعلی (کیلوگرم)</span>
+          <input type="number" name="وزن فعلی به کیلوگرم" min="20" max="400">
+        </div>
+      </div>
+      <p class="note">وزن قرار نیست معیار اصلی پیشرفت ما باشه. فقط برای شناخت نقطه شروع پرسیده می‌شه.</p>
+    </div>
+
+    <!-- Q3 -->
+    <div class="q">
+      <label class="title"><span class="num">۳</span>آیا مورد پزشکی خاصی داری که قبل از فستینگ باید بدونیم؟</label>
+      <div class="warn">این سؤال برای ایمنی خودته. بعضی افراد نباید بدون هماهنگی با پزشک یا متخصص، فستینگ رو شروع کنن. مخصوصاً اگر دیابت نوع ۱ داری، بارداری، شیردهی، یا سابقه اختلال خوردن جدی داری، این دوره برای شروع فست بدون نظارت تخصصی مناسب نیست و باید قبل از شروع حتماً با پزشک یا متخصصت هماهنگ کنی.</div>
+      <p class="maxnote">می‌تونی چند گزینه انتخاب کنی.</p>
+      <div data-checkgroup>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="دیابت نوع ۱"><span>دیابت نوع ۱</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="باردار هستم"><span>باردار هستم</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="شیرده هستم"><span>شیرده هستم</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="سابقه اختلال خوردن جدی دارم"><span>سابقه اختلال خوردن جدی دارم</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="دیابت نوع ۲"><span>دیابت نوع ۲</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="مقاومت به انسولین یا پیش‌دیابت"><span>مقاومت به انسولین یا پیش‌دیابت</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="فشار خون بالا یا مصرف داروی فشار"><span>فشار خون بالا یا مصرف داروی فشار</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="سندرم تخمدان پلی‌کیستیک"><span>سندرم تخمدان پلی‌کیستیک (PCOS)</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="تیروئید / هاشیموتو / داروی تیروئید"><span>تیروئید / هاشیموتو / مصرف داروی تیروئید</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="کبد چرب"><span>کبد چرب</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="مشکل جدی گوارشی"><span>مشکل جدی گوارشی</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="مصرف داروی قند، انسولین، اعصاب، خواب یا هورمونی"><span>مصرف داروی قند، انسولین، داروی اعصاب، خواب، هورمونی یا داروی خاص دیگر</span></label>
+        <label class="opt"><input type="checkbox" name="مورد پزشکی" value="هیچ‌کدوم"><span>هیچ‌کدوم از موارد بالا رو ندارم</span></label>
+        <label class="opt" data-other><input type="checkbox" name="مورد پزشکی" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="مورد پزشکی - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q4 -->
+    <div class="q">
+      <label class="title"><span class="num">۴</span>آیا الان یا اخیراً داروی کاهش وزن مثل اوزمپیک، سماگلوتاید، ویگووی یا مونجارو مصرف کردی؟</label>
+      <div data-radiogroup="ozempic">
+        <label class="opt"><input type="radio" name="داروی کاهش وزن" value="نه، هیچ‌وقت مصرف نکردم"><span>نه، هیچ‌وقت مصرف نکردم.</span></label>
+        <label class="opt"><input type="radio" name="داروی کاهش وزن" value="الان دارم مصرف می‌کنم" data-warn="ozempic-now"><span>الان دارم مصرف می‌کنم.</span></label>
+        <label class="opt"><input type="radio" name="داروی کاهش وزن" value="در ۶ ماه گذشته مصرف کردم ولی الان قطع کردم"><span>در ۶ ماه گذشته مصرف کردم ولی الان قطع کردم.</span></label>
+        <label class="opt"><input type="radio" name="داروی کاهش وزن" value="بیشتر از ۶ ماه پیش مصرف کردم"><span>بیشتر از ۶ ماه پیش مصرف کردم.</span></label>
+        <label class="opt" data-other><input type="radio" name="داروی کاهش وزن" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="داروی کاهش وزن - توضیح" placeholder="مورد دیگر را بنویس…">
+      <div id="ozempic-now" class="warn hidden">مصرف هم‌زمان این داروها با فستینگ نیاز به تنظیمات دقیق‌تری داره. قبل از شروع، حتماً با ما هماهنگ کن تا بازه فست و تغذیه‌ات با شرایطت تنظیم بشه.</div>
+    </div>
+
+    <!-- Q5 (women only) -->
+    <div class="q hidden" id="q-menstruation">
+      <label class="title"><span class="num">۵</span>برای خانم‌ها: وضعیت چرخه قاعدگی‌ات چطوره؟</label>
+      <div data-radiogroup="menstruation">
+        <label class="opt"><input type="radio" name="چرخه قاعدگی" value="منظم و بدون مشکل خاص"><span>منظم و بدون مشکل خاص</span></label>
+        <label class="opt"><input type="radio" name="چرخه قاعدگی" value="منظم ولی با PMS یا علائم سخت"><span>منظم ولی با PMS یا علائم سخت</span></label>
+        <label class="opt"><input type="radio" name="چرخه قاعدگی" value="نامنظم"><span>نامنظم</span></label>
+        <label class="opt"><input type="radio" name="چرخه قاعدگی" value="در دوره پیش‌یائسگی هستم"><span>در دوره پیش‌یائسگی هستم</span></label>
+        <label class="opt"><input type="radio" name="چرخه قاعدگی" value="بعد از یائسگی هستم"><span>بعد از یائسگی هستم</span></label>
+        <label class="opt"><input type="radio" name="چرخه قاعدگی" value="فعلاً قاعدگی ندارم"><span>فعلاً قاعدگی ندارم</span></label>
+        <label class="opt" data-other><input type="radio" name="چرخه قاعدگی" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="چرخه قاعدگی - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q6 -->
+    <div class="q">
+      <label class="title"><span class="num">۶</span>سابقه فستینگ داری؟</label>
+      <div data-radiogroup="fasting">
+        <label class="opt"><input type="radio" name="سابقه فستینگ" value="نه، اولین باره"><span>نه، اولین باره جدی می‌خوام فستینگ رو شروع کنم.</span></label>
+        <label class="opt"><input type="radio" name="سابقه فستینگ" value="امتحان کردم ولی نتیجه نگرفتم"><span>قبلاً امتحان کردم ولی نتیجه نگرفتم.</span></label>
+        <label class="opt"><input type="radio" name="سابقه فستینگ" value="نتیجه گرفتم ولی ادامه ندادم"><span>قبلاً امتحان کردم، نتیجه هم گرفتم ولی ادامه ندادم.</span></label>
+        <label class="opt"><input type="radio" name="سابقه فستینگ" value="الان هم گاهی فست می‌گیرم"><span>الان هم گاهی فست می‌گیرم.</span></label>
+        <label class="opt"><input type="radio" name="سابقه فستینگ" value="تجربه فست‌های طولانی یا سخت داشتم"><span>تجربه فست‌های طولانی یا سخت داشتم.</span></label>
+      </div>
+      <span class="field-label">اگر سابقه داری، کوتاه بنویس:</span>
+      <p class="hint">چه بازه‌هایی گرفتی؟ مثلاً ۱۲/۱۲، ۱۴/۱۰، ۱۶/۸. چی باعث شد ادامه بدی یا ولش کنی؟</p>
+      <textarea name="توضیح سابقه فستینگ"></textarea>
+    </div>
+
+    <!-- Q7 -->
+    <div class="q">
+      <label class="title"><span class="num">۷</span>قبلاً چه رژیم‌ها یا روش‌هایی برای کاهش وزن امتحان کردی؟</label>
+      <p class="maxnote">می‌تونی چند گزینه انتخاب کنی.</p>
+      <div data-checkgroup>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="کالری‌شماری"><span>کالری‌شماری</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="رژیم کم‌کربوهیدرات یا حذف نان و برنج"><span>رژیم کم‌کربوهیدرات یا حذف نان و برنج</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="کتو"><span>کتو</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="رژیم‌های سخت و محدودکننده"><span>رژیم‌های سخت و محدودکننده</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="باشگاه یا ورزش سنگین"><span>باشگاه یا ورزش سنگین</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="دارو یا آمپول لاغری"><span>دارو یا آمپول لاغری</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="جراحی یا روش پزشکی"><span>جراحی یا روش پزشکی</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="رژیم زیر نظر متخصص تغذیه"><span>رژیم زیر نظر متخصص تغذیه</span></label>
+        <label class="opt"><input type="checkbox" name="رژیم‌های قبلی" value="هیچ‌کدوم"><span>هیچ‌کدوم</span></label>
+        <label class="opt" data-other><input type="checkbox" name="رژیم‌های قبلی" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="رژیم‌های قبلی - توضیح" placeholder="مورد دیگر را بنویس…">
+      <span class="field-label">اگر تجربه‌ای داشتی، خیلی کوتاه بنویس:</span>
+      <p class="hint">کدوم روش رو رفتی؟ حدوداً چقدر کم کردی؟ چی شد که ادامه ندادیش یا وزن برگشت؟ مثال: «کالری‌شماری کردم، حدود ۸ کیلو کم کردم، ولی بعد چند ماه خسته شدم و برگشت.»</p>
+      <textarea name="توضیح رژیم‌های قبلی"></textarea>
+    </div>
+
+    <!-- Q8 -->
+    <div class="q">
+      <label class="title"><span class="num">۸</span>الان رابطه‌ات با غذا بیشتر شبیه کدوم گزینه‌هاست؟</label>
+      <p class="maxnote">حداکثر ۳ گزینه انتخاب کن.</p>
+      <div data-checkgroup data-max="3">
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="معمولاً ۳ وعده اصلی می‌خورم"><span>معمولاً ۳ وعده اصلی می‌خورم.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="صبحانه برام مهمه و معمولاً می‌خورم"><span>صبحانه برام مهمه و معمولاً می‌خورم.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="شب‌خوری دارم"><span>شب‌خوری دارم.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="ریزه‌خواری در طول روز دارم"><span>ریزه‌خواری در طول روز دارم.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="ولع شیرینی دارم، مخصوصاً عصر یا شب"><span>ولع شیرینی دارم، مخصوصاً عصر یا شب.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="نان و برنج زیاد می‌خورم"><span>نان و برنج زیاد می‌خورم.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="غذاهام نسبتاً سالمه ولی مقدارش زیاد می‌شه"><span>غذاهام نسبتاً سالمه ولی مقدارش زیاد می‌شه.</span></label>
+        <label class="opt"><input type="checkbox" name="رابطه با غذا" value="الگوی مشخصی ندارم"><span>الگوی مشخصی ندارم.</span></label>
+        <label class="opt" data-other><input type="checkbox" name="رابطه با غذا" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="رابطه با غذا - توضیح" placeholder="مورد دیگر را بنویس…">
+      <span class="field-label">یک روز معمولی غذات رو خیلی کوتاه توضیح بده:</span>
+      <textarea name="یک روز معمولی غذا"></textarea>
+    </div>
+
+    <!-- Q9 -->
+    <div class="q">
+      <label class="title"><span class="num">۹</span>خواب و انرژی‌ات معمولاً چطوره؟</label>
+      <p class="maxnote">حداکثر ۳ گزینه انتخاب کن.</p>
+      <div data-checkgroup data-max="3">
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="خوابم معمولاً خوبه"><span>خوابم معمولاً خوبه.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="دیر می‌خوابم"><span>دیر می‌خوابم.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="خوابم سبک یا بی‌کیفیته"><span>خوابم سبک یا بی‌کیفیته.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="صبح‌ها خسته بیدار می‌شم"><span>صبح‌ها خسته بیدار می‌شم.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="بعدازظهرها افت انرژی دارم"><span>بعدازظهرها افت انرژی دارم.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="بعد غذا خواب‌آلود می‌شم"><span>بعد غذا خواب‌آلود می‌شم.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="استرس یا فکر زیاد روی خوابم اثر می‌ذاره"><span>استرس یا فکر زیاد روی خوابم اثر می‌ذاره.</span></label>
+        <label class="opt"><input type="checkbox" name="خواب و انرژی" value="هنوز دقت نکردم"><span>هنوز دقت نکردم.</span></label>
+        <label class="opt" data-other><input type="checkbox" name="خواب و انرژی" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="خواب و انرژی - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q10 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۰</span>فعالیت بدنی یا ورزش فعلی‌ات چقدره؟</label>
+      <div data-radiogroup="activity">
+        <label class="opt"><input type="radio" name="فعالیت بدنی" value="فقط کارهای روزمره و کمی راه رفتن"><span>فقط کارهای روزمره و کمی راه رفتن دارم.</span></label>
+        <label class="opt"><input type="radio" name="فعالیت بدنی" value="هفته‌ای چند بار پیاده‌روی"><span>هفته‌ای چند بار پیاده‌روی می‌کنم.</span></label>
+        <label class="opt"><input type="radio" name="فعالیت بدنی" value="باشگاه و تمرین قدرتی"><span>باشگاه می‌رم و تمرین قدرتی می‌کنم.</span></label>
+        <label class="opt"><input type="radio" name="فعالیت بدنی" value="ورزش هوازی منظم"><span>ورزش هوازی منظم دارم.</span></label>
+        <label class="opt"><input type="radio" name="فعالیت بدنی" value="ورزشم نامنظمه"><span>ورزشم نامنظمه.</span></label>
+        <label class="opt" data-other><input type="radio" name="فعالیت بدنی" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="فعالیت بدنی - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q11 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۱</span>محیط خونه و خریدت چقدر با مسیر کاهش وزن هماهنگه؟</label>
+      <p class="maxnote">حداکثر ۲ گزینه انتخاب کن.</p>
+      <div data-checkgroup data-max="2">
+        <label class="opt"><input type="checkbox" name="محیط خونه و خرید" value="بیشتر خرید خونه با خودمه"><span>بیشتر خرید خونه با خودمه.</span></label>
+        <label class="opt"><input type="checkbox" name="محیط خونه و خرید" value="معمولاً غذای سالم در دسترس دارم"><span>معمولاً غذای سالم در دسترس دارم.</span></label>
+        <label class="opt"><input type="checkbox" name="محیط خونه و خرید" value="خانواده یا هم‌خونه چیزهای وسوسه‌کننده می‌خرن"><span>خانواده یا هم‌خونه چیزهای وسوسه‌کننده می‌خرن.</span></label>
+        <label class="opt"><input type="checkbox" name="محیط خونه و خرید" value="خودم خوراکی وسوسه‌کننده زیاد می‌خرم"><span>خودم خوراکی وسوسه‌کننده زیاد می‌خرم.</span></label>
+        <label class="opt"><input type="checkbox" name="محیط خونه و خرید" value="کنترل زیادی روی خرید و غذای خونه ندارم"><span>کنترل زیادی روی خرید و غذای خونه ندارم.</span></label>
+        <label class="opt" data-other><input type="checkbox" name="محیط خونه و خرید" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="محیط خونه و خرید - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q12 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۲</span>اطرافیانت معمولاً مسیر تغذیه و فستت رو راحت‌تر می‌کنن یا سخت‌تر؟</label>
+      <p class="maxnote">حداکثر ۲ گزینه انتخاب کن.</p>
+      <div data-checkgroup data-max="2">
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="همسر یا پارتنرم حمایتم می‌کنه"><span>همسر یا پارتنرم حمایتم می‌کنه.</span></label>
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="همسر یا پارتنرم گاهی مسیر رو سخت‌تر می‌کنه"><span>همسر یا پارتنرم گاهی مسیر رو سخت‌تر می‌کنه.</span></label>
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="خانواده زیاد تعارف می‌کنن"><span>خانواده زیاد تعارف می‌کنن.</span></label>
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="مهمونی و دورهمی زیاد دارم"><span>مهمونی و دورهمی زیاد دارم.</span></label>
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="محل کار یا همکارها روی خوردنم اثر می‌ذارن"><span>محل کار یا همکارها روی خوردنم اثر می‌ذارن.</span></label>
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="بچه‌ها یا شرایط خونه کار رو برام سخت می‌کنن"><span>بچه‌ها یا شرایط خونه کار رو برام سخت می‌کنن.</span></label>
+        <label class="opt"><input type="checkbox" name="اطرافیان" value="بیشتر مسیرم دست خودمه و فشار بیرونی زیادی ندارم"><span>بیشتر مسیرم دست خودمه و فشار بیرونی زیادی ندارم.</span></label>
+        <label class="opt" data-other><input type="checkbox" name="اطرافیان" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="اطرافیان - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q13 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۳</span>وقتی از برنامه غذایی‌ات خارج می‌شی، معمولاً چه واکنشی داری؟</label>
+      <p class="maxnote">حداکثر ۲ گزینه انتخاب کن.</p>
+      <div data-checkgroup data-max="2">
+        <label class="opt"><input type="checkbox" name="واکنش به خروج" value="خودمو سرزنش می‌کنم"><span>خودمو سرزنش می‌کنم.</span></label>
+        <label class="opt"><input type="checkbox" name="واکنش به خروج" value="سعی می‌کنم سریع برگردم به روال"><span>سعی می‌کنم سریع برگردم به روال.</span></label>
+        <label class="opt"><input type="checkbox" name="واکنش به خروج" value="برای جبران، رژیم سنگین‌تر یا سخت‌تر می‌گیرم"><span>برای جبران، رژیم سنگین‌تر یا سخت‌تر می‌گیرم.</span></label>
+        <label class="opt"><input type="checkbox" name="واکنش به خروج" value="ادامه می‌دم به خوردن چون حس می‌کنم کنترل از دستم رفته"><span>ادامه می‌دم به خوردن چون حس می‌کنم از دستم در رفته.</span></label>
+        <label class="opt"><input type="checkbox" name="واکنش به خروج" value="هنوز نمی‌دونم الگوی واکنشم چیه"><span>هنوز نمی‌دونم الگوی واکنشم چیه.</span></label>
+        <label class="opt" data-other><input type="checkbox" name="واکنش به خروج" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="واکنش به خروج - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <!-- Q14 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۴</span>چرا الان تصمیم گرفتی وارد این دوره بشی؟<span class="req">*</span></label>
+      <p class="hint">چی تو زندگی‌ات باعث شد الان جدی بشی؟ مثلاً سلامتی، خستگی از رژیم‌های قبلی، لباس‌ها، اعتمادبه‌نفس، حرف پزشک، رابطه با بدن، انرژی، یا هر چیز دیگه‌ای.</p>
+      <textarea name="چرا الان" required></textarea>
+    </div>
+
+    <!-- Q15 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۵</span>اگه به وزن و بدن ایده‌آل خودت برسی، چه اتفاق خوبی تو زندگیت می‌افته؟<span class="req">*</span></label>
+      <p class="hint">فقط درباره وزن و سایز ننویس. درباره زندگیت بنویس. مثلاً انرژی، لباس، اعتمادبه‌نفس، رابطه با غذا، رابطه با بدن، نظم، خواب، مهمونی، حس کنترل، یا آرامش ذهنی.</p>
+      <textarea name="زندگی ایده‌آل" required></textarea>
+    </div>
+
+    <!-- Q16 -->
+    <div class="q">
+      <label class="title"><span class="num">۱۶</span>بزرگ‌ترین مانع تو برای نرسیدن به وزن و بدن ایده‌آل خودت چیه؟</label>
+      <p class="maxnote">حداکثر ۲ گزینه انتخاب کن.</p>
+      <div data-checkgroup data-max="2">
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="نان و برنج زیاد"><span>نان و برنج زیاد</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="ولع شیرینی"><span>ولع شیرینی</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="ریزه‌خواری"><span>ریزه‌خواری</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="شب‌خوری"><span>شب‌خوری</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="مهمونی و دورهمی"><span>مهمونی و دورهمی</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="همراه نبودن خانواده"><span>همراه نبودن خانواده</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="بی‌نظمی کاری یا سفر"><span>بی‌نظمی کاری یا سفر</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="غذای آماده نداشتن"><span>غذای آماده نداشتن</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="خواب بد و خستگی"><span>خواب بد و خستگی</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="استرس و خوردن احساسی"><span>استرس و خوردن احساسی</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="خودسرزنشی بعد لغزش"><span>خودسرزنشی بعد لغزش</span></label>
+        <label class="opt"><input type="checkbox" name="بزرگ‌ترین مانع" value="ترس از اینکه مثل دفعات قبل ادامه ندم"><span>ترس از اینکه مثل دفعات قبل ادامه ندم</span></label>
+        <label class="opt" data-other><input type="checkbox" name="بزرگ‌ترین مانع" value="مورد دیگر"><span>مورد دیگر</span></label>
+      </div>
+      <input type="text" class="other-text hidden" name="بزرگ‌ترین مانع - توضیح" placeholder="مورد دیگر را بنویس…">
+    </div>
+
+    <div class="submit-row">
+      <button type="submit">ثبت و ارسال فرم</button>
+    </div>
+  </form>
+  <footer>این فرم محرمانه است و فقط برای شناخت نقطه شروع تو استفاده می‌شه.</footer>
+</div>
+
+<script>
+  // highlight selected option rows
+  document.querySelectorAll('.opt input').forEach(function(inp){
+    inp.addEventListener('change', function(){
+      if(inp.type==='radio'){
+        var name=inp.name;
+        document.querySelectorAll('input[name="'+CSS.escape(name)+'"]').forEach(function(r){
+          r.closest('.opt').classList.toggle('checked', r.checked);
+        });
+      } else {
+        inp.closest('.opt').classList.toggle('checked', inp.checked);
+      }
+    });
+  });
+
+  // max-select enforcement for checkbox groups
+  document.querySelectorAll('[data-checkgroup][data-max]').forEach(function(group){
+    var max=parseInt(group.getAttribute('data-max'),10);
+    group.addEventListener('change', function(){
+      var checked=group.querySelectorAll('input[type=checkbox]:checked');
+      if(checked.length>max){
+        // uncheck the just-changed box is hard; instead disable others
+      }
+      var boxes=group.querySelectorAll('input[type=checkbox]');
+      if(checked.length>=max){
+        boxes.forEach(function(b){ if(!b.checked) b.disabled=true; });
+      } else {
+        boxes.forEach(function(b){ b.disabled=false; });
+      }
+    });
+  });
+
+  // "other" text box toggle
+  document.querySelectorAll('[data-other] input').forEach(function(inp){
+    inp.addEventListener('change', function(){
+      var q=inp.closest('.q');
+      var box=q.querySelector('.other-text');
+      if(!box) return;
+      if(inp.type==='radio'){
+        box.classList.toggle('hidden', !inp.checked);
+      } else {
+        box.classList.toggle('hidden', !inp.checked);
+      }
+    });
+  });
+
+  // conditional warning for ozempic "now"
+  document.querySelectorAll('input[name="داروی کاهش وزن"]').forEach(function(inp){
+    inp.addEventListener('change', function(){
+      var warn=document.getElementById('ozempic-now');
+      warn.classList.toggle('hidden', inp.getAttribute('data-warn')!=='ozempic-now');
+    });
+  });
+
+  // show women's question only when gender = زن
+  var gender=document.getElementById('gender');
+  var qMen=document.getElementById('q-menstruation');
+  gender.addEventListener('change', function(){
+    qMen.classList.toggle('hidden', gender.value!=='زن');
+  });
+</script>
+</body>
+</html>
